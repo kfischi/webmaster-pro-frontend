@@ -55,7 +55,7 @@ export default function HomePage() {
             >
               🎨 גלריית תבניות
             </button>
-            
+
             <button
               onClick={() => window.location.href = '/editor'}
               style={{
@@ -73,6 +73,25 @@ export default function HomePage() {
               }}
             >
               ✏️ אדיטור מתקדם
+            </button>
+
+            <button
+              onClick={() => window.location.href = '/presentation'}
+              style={{
+                padding: '20px 40px',
+                fontSize: '1.3rem',
+                fontWeight: 'bold',
+                background: 'rgba(255,255,255,0.2)',
+                color: 'white',
+                border: '2px solid white',
+                borderRadius: '50px',
+                cursor: 'pointer',
+                backdropFilter: 'blur(10px)',
+                transition: 'all 0.3s',
+                minWidth: '200px'
+              }}
+            >
+              🎬 צפה במצגת
             </button>
           </div>
         </div>
