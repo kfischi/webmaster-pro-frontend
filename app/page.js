@@ -74,6 +74,25 @@ export default function HomePage() {
             >
               ✏️ אדיטור מתקדם
             </button>
+
+            <button
+              onClick={() => window.location.href = '/presentation'}
+              style={{
+                padding: '20px 40px',
+                fontSize: '1.3rem',
+                fontWeight: 'bold',
+                background: 'rgba(0,0,0,0.25)',
+                color: 'white',
+                border: '2px solid rgba(255,255,255,0.6)',
+                borderRadius: '50px',
+                cursor: 'pointer',
+                backdropFilter: 'blur(10px)',
+                transition: 'all 0.3s',
+                minWidth: '200px'
+              }}
+            >
+              🎬 צפו במצגת
+            </button>
           </div>
         </div>
       </section>
